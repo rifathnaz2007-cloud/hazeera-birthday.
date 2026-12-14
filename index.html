@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffe4ef">
+  <title>Happy Birthday, Hazeera Tabussam! 💗</title>
+  <style>
+    :root { --pink:#ff5f9e; --deep:#c62c70; --pale:#fff4f8; --ink:#67334c; }
+    * { box-sizing: border-box; }
+    body {
+      margin:0; min-height:100vh; overflow-x:hidden; color:var(--ink);
+      font-family: "Trebuchet MS", Arial, sans-serif;
+      background: radial-gradient(circle at top, #fff 0, #ffeaf3 45%, #ffd6e8 100%);
+    }
+    .floaties { position:fixed; inset:0; overflow:hidden; pointer-events:none; z-index:0; }
+    .floaties span { position:absolute; bottom:-60px; opacity:.65; animation: rise linear infinite; }
+    @keyframes rise { from { transform:translateY(0) rotate(0); opacity:0; } 12% {opacity:.7;} to {transform:translateY(-115vh) rotate(25deg); opacity:0;} }
+    main { position:relative; z-index:1; width:min(92%,720px); margin:32px auto; padding:clamp(22px,5vw,48px); text-align:center; }
+    .card {
+      background:rgba(255,255,255,.86); border:2px solid #ffc5dc; border-radius:30px;
+      padding:clamp(22px,5vw,44px); box-shadow:0 18px 55px rgba(198,44,112,.15);
+    }
+    .topline { display:inline-block; padding:8px 14px; border-radius:999px; background:#ffe0ed; color:var(--deep); font-size:.88rem; letter-spacing:.06em; }
+    .cake { font-size:clamp(54px,12vw,86px); margin:16px 0 4px; filter:drop-shadow(0 5px 5px #f7bfd5); }
+    h1 { margin:8px 0 10px; font-size:clamp(2.2rem,8vw,4.4rem); line-height:1.05; color:var(--deep); }
+    .subtitle { font-size:clamp(1rem,3vw,1.25rem); line-height:1.7; margin:16px auto; max-width:540px; }
+    .name { color:#f0448b; font-weight:800; }
+    .button {
+      border:0; border-radius:999px; padding:14px 23px; margin:14px 0 4px;
+      color:white; background:linear-gradient(135deg,#ff6aa7,#e83f86); font-size:1rem;
+      font-weight:700; box-shadow:0 8px 20px #f6a8c8; cursor:pointer;
+    }
+    .button:focus-visible { outline:3px solid #7d2450; outline-offset:4px; }
+    .hidden { display:none; }
+    .letter { margin:24px auto 0; max-width:560px; padding:22px; border-radius:22px; background:#fff0f6; border:1px dashed #f28db7; text-align:left; line-height:1.85; animation: pop .55s ease both; }
+    @keyframes pop { from {opacity:0; transform:translateY(12px) scale(.98)} to {opacity:1; transform:none} }
+    .signoff { text-align:center; color:var(--deep); font-weight:800; margin-top:22px; font-size:1.08rem; }
+    .tiny { margin-top:22px; font-size:.86rem; color:#9a5b78; }
+    .burst { position:fixed; z-index:5; pointer-events:none; animation: burst 1.8s ease-out forwards; font-size:24px; }
+    @keyframes burst { 0% {transform:translateY(0) scale(.5); opacity:0} 15% {opacity:1} 100% {transform:translateY(-180px) rotate(25deg) scale(1.3); opacity:0} }
+    @media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; scroll-behavior:auto !important; } }
+  </style>
+</head>
+<body>
+  <div class="floaties" id="floaties" aria-hidden="true"></div>
+  <main>
+    <section class="card">
+      <div class="topline">A LITTLE SURPRISE FOR MY INTER BEST FRIEND 💌</div>
+      <div class="cake" aria-hidden="true">🎂</div>
+      <h1>Happy Birthday!</h1>
+      <div class="subtitle">
+        To my inter best friend<br>
+        <span class="name">Hazeera Tabussam 💗</span>
+      </div>
+      <p class="subtitle">Today is all about YOU! You deserve all the love, happiness, and beautiful things this world has to offer. 🎀✨</p>
+      <button class="button" id="openBtn" type="button">Open your little surprise 💝</button>
+      <div id="letter" class="letter hidden" aria-live="polite">
+        <p>Happiest Birthdayyyy, my inter best friend, Hazeera Tabussam! 😭💗🎀</p>
+        <p>May Allah bless you with endless happiness, good health, success, and everything your heart wishes for. Aameen 🤲🏻🧿 May your smile never fade, your dreams come true, and your heart always be surrounded by love. 🥹🤍</p>
+        <p>You hold such a special place in my heart, and I hope our bond stays this beautiful foreverrr! More memories, more pagalpan, more gossip, and more reasons to annoy each other! 😭😂💋</p>
+        <p>You're such a special part of my life, and I'll always treasure our inter memories, our talks, and all the fun we shared. 🥹💗🫂</p>
+        <p>I love you sooo muchhh, my sweethearttt! Have the most beautiful birthday everrr! 🎂🎉💞</p>
+        <div class="signoff">From yours, only yours,<br>Rifathhhh 💋🎀</div>
+      </div>
+      <div class="tiny">Made with lots of love, just for you 💗</div>
+    </section>
+  </main>
+  <script>
+    const floaties = document.getElementById('floaties');
+    const symbols = ['💗','💕','💖','♡','🎀','✨'];
+    for (let i = 0; i < 24; i++) {
+      const s = document.createElement('span');
+      s.textContent = symbols[i % symbols.length];
+      s.style.left = (Math.random() * 100) + '%';
+      s.style.fontSize = (16 + Math.random() * 22) + 'px';
+      s.style.animationDuration = (8 + Math.random() * 11) + 's';
+      s.style.animationDelay = (-Math.random() * 16) + 's';
+      floaties.appendChild(s);
+    }
+    document.getElementById('openBtn').addEventListener('click', () => {
+      const letter = document.getElementById('letter');
+      letter.classList.remove('hidden');
+      document.getElementById('openBtn').textContent = 'Your surprise is open! 💗';
+      document.getElementById('openBtn').disabled = true;
+      for (let i = 0; i < 28; i++) {
+        const b = document.createElement('span');
+        b.className = 'burst';
+        b.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+        b.style.left = (8 + Math.random() * 84) + 'vw';
+        b.style.top = (45 + Math.random() * 35) + 'vh';
+        b.style.animationDelay = (Math.random() * .45) + 's';
+        document.body.appendChild(b);
+        setTimeout(() => b.remove(), 2400);
+      }
+    });
+  </script>
+</body>
+</html>
